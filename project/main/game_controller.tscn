@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3 uid="uid://bssdivqktcl8l"]
+
+[ext_resource type="Script" path="res://main/game_controller.gd" id="1_gjjts"]
+[ext_resource type="PackedScene" uid="uid://cbi7hjvtku5hp" path="res://views/gui/main_menu.tscn" id="1_q85op"]
+[ext_resource type="PackedScene" uid="uid://cco2romwlmght" path="res://views/main_game.tscn" id="2_1w4iv"]
+
+[node name="GameController" type="Node"]
+script = ExtResource("1_gjjts")
+
+[node name="MainGame" parent="." instance=ExtResource("2_1w4iv")]
+
+[node name="MainMenu" parent="." instance=ExtResource("1_q85op")]
+metadata/_edit_lock_ = true

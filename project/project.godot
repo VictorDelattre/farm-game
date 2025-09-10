@@ -1,0 +1,40 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="FarmGame"
+run/main_scene="res://main/game_controller.tscn"
+run/main_loop_type="CustomMainLoop"
+config/features=PackedStringArray("4.2", "Mobile")
+config/icon="res://resources/sprites/farmhouse.png"
+
+[audio]
+
+buses/default_bus_layout="res://resources/default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/aspect="expand"
+window/stretch/scale_mode="integer"
+
+[gui]
+
+theme/custom="res://resources/default_theme.tres"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Localization.en.translation", "res://Localization.ro.translation")
+
+[rendering]
+
+renderer/rendering_method="mobile"

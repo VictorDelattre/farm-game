@@ -1,0 +1,72 @@
+[gd_scene load_steps=11 format=3 uid="uid://2r56dxm41d7s"]
+
+[ext_resource type="Texture2D" uid="uid://bfo8frmeyxu1m" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="1_7kscx"]
+[ext_resource type="Texture2D" uid="uid://bu7o4pwjj7otp" path="res://resources/sprites/Sprout Lands - Sprites - Basic pack/Objects/Basic_Plants.png" id="2_j32q5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rdtr"]
+atlas = ExtResource("2_j32q5")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqogq"]
+atlas = ExtResource("2_j32q5")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dga6k"]
+atlas = ExtResource("2_j32q5")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kok7m"]
+atlas = ExtResource("2_j32q5")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mxl4y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rdtr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fqogq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dga6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kok7m")
+}],
+"loop": false,
+"name": &"grow_wheat",
+"speed": 0.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_geui2"]
+size = Vector2(44, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yt5n8"]
+atlas = ExtResource("1_7kscx")
+region = Rect2(837, 132, 22, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4fg6k"]
+atlas = ExtResource("1_7kscx")
+region = Rect2(869, 134, 22, 22)
+
+[node name="CropComponent" type="Area2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_mxl4y")
+animation = &"grow_wheat"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_geui2")
+
+[node name="CropTextureButton" type="TextureButton" parent="."]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+texture_normal = SubResource("AtlasTexture_yt5n8")
+texture_pressed = SubResource("AtlasTexture_4fg6k")
+stretch_mode = 5

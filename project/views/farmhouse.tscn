@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3t7y0m74y4n"]
+
+[ext_resource type="Texture2D" uid="uid://77rk33gda64u" path="res://resources/sprites/tester_farmhouse.png" id="1_gk7fc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xywrp"]
+size = Vector2(174, 119)
+
+[node name="Farmhouse" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_gk7fc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, -1.5)
+shape = SubResource("RectangleShape2D_xywrp")

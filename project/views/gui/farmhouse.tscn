@@ -1,0 +1,94 @@
+[gd_scene load_steps=4 format=3 uid="uid://bfun8t67xno2w"]
+
+[ext_resource type="Texture2D" uid="uid://bu7o4pwjj7otp" path="res://resources/sprites/Sprout Lands - Sprites - Basic pack/Objects/Basic_Plants.png" id="1_ejlks"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y3qkr"]
+atlas = ExtResource("1_ejlks")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7jdc"]
+atlas = ExtResource("1_ejlks")
+region = Rect2(80, 16, 16, 16)
+
+[node name="VBoxContainer" type="VBoxContainer"]
+offset_right = 166.0
+offset_bottom = 23.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="WheatLabel" type="Label" parent="HBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_y3qkr")
+stretch_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="CarrotLabel" type="Label" parent="HBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/HBoxContainer2"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_r7jdc")
+stretch_mode = 2
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="CowLabel" type="Label" parent="HBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/HBoxContainer3"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_r7jdc")
+stretch_mode = 2
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="ChickenLabel" type="Label" parent="HBoxContainer/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/HBoxContainer4"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_r7jdc")
+stretch_mode = 2
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="PigLabel" type="Label" parent="HBoxContainer/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/HBoxContainer5"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_r7jdc")
+stretch_mode = 2
+
+[node name="ConvertButton" type="Button" parent="."]
+layout_mode = 2
+text = "CONVERT_BUTTON"

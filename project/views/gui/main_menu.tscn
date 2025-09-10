@@ -1,0 +1,85 @@
+[gd_scene load_steps=9 format=3 uid="uid://cbi7hjvtku5hp"]
+
+[ext_resource type="Script" path="res://views/gui/main_menu.gd" id="1_xqpk3"]
+[ext_resource type="Texture2D" uid="uid://bfo8frmeyxu1m" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="2_lr608"]
+[ext_resource type="Texture2D" uid="uid://b764qnbt2dteb" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/UI Big Play Button.png" id="2_x2anr"]
+[ext_resource type="PackedScene" uid="uid://c0txq2iac0dol" path="res://views/gui/settings.tscn" id="4_trj57"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ylh0"]
+atlas = ExtResource("2_x2anr")
+region = Rect2(3, 34, 90, 27)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_musx5"]
+atlas = ExtResource("2_x2anr")
+region = Rect2(99, 36, 90, 25)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yp8ii"]
+atlas = ExtResource("2_lr608")
+region = Rect2(645, 68, 22, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rdf8x"]
+atlas = ExtResource("2_lr608")
+region = Rect2(677, 70, 22, 22)
+
+[node name="MainMenu" type="CanvasLayer"]
+script = ExtResource("1_xqpk3")
+
+[node name="Settings" parent="." instance=ExtResource("4_trj57")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -105.0
+offset_top = -42.5
+offset_right = 105.0
+offset_bottom = 42.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -35.0
+offset_top = -50.5
+offset_right = 35.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+focus_neighbor_top = NodePath("../QuitButton")
+text = "START_BUTTON"
+
+[node name="StartButton4" type="TextureButton" parent="VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_5ylh0")
+texture_pressed = SubResource("AtlasTexture_musx5")
+stretch_mode = 5
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "SETTINGS_BUTTON"
+
+[node name="SettingsButton4" type="TextureButton" parent="VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = SubResource("AtlasTexture_yp8ii")
+texture_pressed = SubResource("AtlasTexture_rdf8x")
+stretch_mode = 5
+
+[node name="QuitButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../StartButton")
+text = "QUIT_BUTTON"

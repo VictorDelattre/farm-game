@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c0txq2iac0dol"]
+
+[node name="Settings" type="VBoxContainer"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "BACKGROUND_SETTING_TEXT"
+
+[node name="HSliderBackground" type="HSlider" parent="HBoxContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+max_value = 1.5
+step = 0.001
+value = 1.0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer2"]
+layout_mode = 2
+text = "SOUND_EFFECTS_SETTING_TEXT"
+
+[node name="HSliderEffects" type="HSlider" parent="HBoxContainer2"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+max_value = 1.5
+step = 0.001
+value = 1.0
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="HBoxContainer3"]
+layout_mode = 2
+text = "LANGUAGE_SETTING_TEXT"
+
+[node name="OptionButton" type="OptionButton" parent="HBoxContainer3"]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "ENGLISH_BUTTON"
+popup/item_0/id = 0
+popup/item_1/text = "ROMANIAN_BUTTON"
+popup/item_1/id = 1
+popup/item_2/text = "FRENCH_BUTTON"
+popup/item_2/id = 2
+
+[node name="BackSettingsButton" type="Button" parent="."]
+layout_mode = 2
+text = "BACK_BUTTON"

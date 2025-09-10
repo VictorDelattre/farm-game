@@ -1,0 +1,146 @@
+[gd_scene load_steps=10 format=3 uid="uid://6wrgpigr3q3f"]
+
+[ext_resource type="Texture2D" uid="uid://bfo8frmeyxu1m" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Sprite sheet for Basic Pack.png" id="1_airtw"]
+[ext_resource type="PackedScene" uid="uid://dywmqvgfx1x2b" path="res://views/gui/crop_type_selector.tscn" id="2_s4kio"]
+[ext_resource type="Texture2D" uid="uid://1pv6bcovujgd" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Icons/special icons/Special Icons.png" id="2_ueuxv"]
+[ext_resource type="Texture2D" uid="uid://78kr8ms2vrur" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Dialouge UI/Premade dialog box medium.png" id="2_yiy3r"]
+[ext_resource type="PackedScene" uid="uid://c0txq2iac0dol" path="res://views/gui/settings.tscn" id="3_bar50"]
+[ext_resource type="PackedScene" uid="uid://bfun8t67xno2w" path="res://views/gui/farmhouse.tscn" id="6_7dhxx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w6cnw"]
+atlas = ExtResource("1_airtw")
+region = Rect2(645, 68, 22, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0q3h"]
+atlas = ExtResource("1_airtw")
+region = Rect2(677, 70, 22, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4pc2w"]
+atlas = ExtResource("2_ueuxv")
+region = Rect2(100, 19, 7, 9)
+
+[node name="UI" type="CanvasLayer"]
+
+[node name="HUD" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="HUDSettingsButton" type="TextureButton" parent="HUD"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+texture_normal = SubResource("AtlasTexture_w6cnw")
+texture_pressed = SubResource("AtlasTexture_f0q3h")
+stretch_mode = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HUD"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="GoldLabel" type="Label" parent="HUD/HBoxContainer"]
+layout_mode = 2
+text = "0"
+
+[node name="TextureRect" type="TextureRect" parent="HUD/HBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_4pc2w")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="CropTypeSelectorPanel" type="Panel" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -52.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CropTypeSelector" parent="CropTypeSelectorPanel" instance=ExtResource("2_s4kio")]
+layout_mode = 1
+anchors_preset = 15
+anchor_top = 0.0
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -156.0
+offset_right = 156.0
+offset_bottom = 85.0
+grow_horizontal = 2
+texture = ExtResource("2_yiy3r")
+stretch_mode = 5
+
+[node name="RichTextLabel" type="RichTextLabel" parent="TextureRect"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -228.0
+offset_top = -56.0
+offset_right = -17.0
+offset_bottom = -18.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Hello, first step tuto"
+fit_content = true
+scroll_active = false
+
+[node name="SettingsPanel" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -142.0
+offset_top = -110.0
+offset_right = 142.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"SettingsPanel"
+
+[node name="Settings" parent="SettingsPanel" instance=ExtResource("3_bar50")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FarmhousePanel" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -117.0
+offset_top = -77.5
+offset_right = 117.0
+offset_bottom = 77.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+
+[node name="VBoxContainer" parent="FarmhousePanel" instance=ExtResource("6_7dhxx")]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_bottom = 0.0
+grow_vertical = 2

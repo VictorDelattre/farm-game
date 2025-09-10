@@ -1,0 +1,36 @@
+[gd_scene load_steps=7 format=3 uid="uid://7p7i58c4snyp"]
+
+[ext_resource type="PackedScene" uid="uid://cyg27unbdd7l2" path="res://views/outer_map.tscn" id="1_6gs24"]
+[ext_resource type="PackedScene" uid="uid://cmobrtodgw6fs" path="res://views/map_1.tscn" id="4_v68b5"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_fory5"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3yngp"]
+normal = Vector2(1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_wsahh"]
+normal = Vector2(-1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ta01i"]
+normal = Vector2(0, 1)
+
+[node name="World" type="Node2D"]
+
+[node name="OuterMap" parent="." instance=ExtResource("1_6gs24")]
+
+[node name="Map1" parent="." instance=ExtResource("4_v68b5")]
+position = Vector2(0, 0)
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("WorldBoundaryShape2D_fory5")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("WorldBoundaryShape2D_3yngp")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("WorldBoundaryShape2D_wsahh")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("WorldBoundaryShape2D_ta01i")

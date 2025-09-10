@@ -1,0 +1,30 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://loffq5yx8fxt"]
+
+[ext_resource type="Texture2D" uid="uid://vdclrtqp4bml" path="res://resources/sprites/Sprout Lands - UI Pack - Basic pack/Sprite sheets/Setting menu.png" id="1_ee57u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mcoyr"]
+atlas = ExtResource("1_ee57u")
+region = Rect2(139, 12, 106, 122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1btki"]
+texture = SubResource("AtlasTexture_mcoyr")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fsjps"]
+atlas = ExtResource("1_ee57u")
+region = Rect2(11, 12, 106, 122)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ykbqw"]
+texture = SubResource("AtlasTexture_fsjps")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxTexture_1btki")
+SettingsPanel/base_type = &"Panel"
+SettingsPanel/styles/panel = SubResource("StyleBoxTexture_ykbqw")

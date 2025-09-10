@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dywmqvgfx1x2b"]
+
+[node name="CropTypeSelector" type="HBoxContainer"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="TomatoSeed" type="Button" parent="."]
+layout_mode = 2
+text = "TOMATO_BUTTON"
+
+[node name="CarrotSeed" type="Button" parent="."]
+layout_mode = 2
+text = "CARROT_BUTTON"
+
+[node name="PotatoSeed" type="Button" parent="."]
+layout_mode = 2
+text = "POTATO_BUTTON"
